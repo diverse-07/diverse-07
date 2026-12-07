@@ -7,10 +7,14 @@
     <img src="https://img.shields.io/badge/Portfolio-harshone.bond-F59E0B?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio: harshone.bond" />
   </a>
   <a href="https://www.linkedin.com/in/harsh-pathak-b712b1410">
-    <img src="https://img.shields.io/badge/LinkedIn-Harsh_Pathak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Harsh_Pathak-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
+  <a href="https://www.agensi.io/creators/8elence">
+    <img src="https://img.shields.io/badge/Agensi-8elence-10B981?style=for-the-badge" alt="Agensi" />
+  </a>
+  <br />
   <a href="mailto:pathakharsh9971@gmail.com">
-    <img src="https://img.shields.io/badge/Email-pathakharsh9971%40gmail.com-1F2433?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Mail_Me-1F2433?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://t.me/diversedawg">
     <img src="https://img.shields.io/badge/Telegram-%40diversedawg-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
@@ -20,9 +24,6 @@
   </a>
   <a href="https://instagram.com/_harsh.4zx">
     <img src="https://img.shields.io/badge/Instagram-%40__harsh.4zx-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.agensi.io/creators/8elence">
-    <img src="https://img.shields.io/badge/Agensi-8elence-10B981?style=for-the-badge&logoColor=white" alt="Agensi" />
   </a>
 </p>
 
