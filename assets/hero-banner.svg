@@ -1,0 +1,95 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="60%" stop-color="#0E1422"/>
+      <stop offset="100%" stop-color="#0A151E"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 60) scale(360 220)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 250) scale(380 230)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#bgGrad)" stroke="#1F2937" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="306" rx="17" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="306" rx="17" fill="url(#glowLeft)"/>
+  <rect x="2" y="2" width="1196" height="306" rx="17" fill="url(#glowRight)"/>
+
+  <!-- Top accent hairline -->
+  <rect x="140" y="1.5" width="920" height="2" rx="1" fill="url(#lineGrad)"/>
+
+  <!-- Left geometric Git-shield emblem -->
+  <g transform="translate(64, 72)">
+    <rect x="0" y="0" width="128" height="128" rx="28" fill="#0E1726" stroke="url(#accentGrad)" stroke-width="2"/>
+    <!-- Shield outline -->
+    <path d="M64 24 L98 38 V66 C98 87 83 102 64 109 C45 102 30 87 30 66 V38 Z" fill="#0B1320" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Git branch nodes -->
+    <line x1="54" y1="48" x2="54" y2="82" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+    <path d="M54 74 C54 64 74 68 74 56" fill="none" stroke="#06B6D4" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="54" cy="46" r="5.5" fill="#0B1320" stroke="#10B981" stroke-width="2.5"/>
+    <circle cx="74" cy="54" r="5.5" fill="#0B1320" stroke="#06B6D4" stroke-width="2.5"/>
+    <circle cx="54" cy="84" r="5.5" fill="#0B1320" stroke="#06B6D4" stroke-width="2.5"/>
+  </g>
+
+  <!-- Status badge top right -->
+  <g transform="translate(918, 42)">
+    <rect x="0" y="0" width="222" height="34" rx="17" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="20" cy="17" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="22" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.6">OPEN TO COLLABORATE</text>
+  </g>
+
+  <!-- Main Heading & Handle -->
+  <text x="228" y="122" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">8elence</text>
+  <text x="454" y="122" fill="#06B6D4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500">@diverse-07</text>
+
+  <!-- Tagline -->
+  <text x="228" y="164" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="400">
+    AI Agent Skills · Offline Forensic &amp; ML Systems · Full-Stack Hardware Mesh
+  </text>
+
+  <!-- Stack Pills -->
+  <g transform="translate(228, 198)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">
+    <rect x="0" y="0" width="128" height="32" rx="8" fill="#111827" stroke="#10B981" stroke-opacity="0.5"/>
+    <text x="64" y="21" text-anchor="middle" fill="#10B981">Agent Skills</text>
+
+    <rect x="142" y="0" width="96" height="32" rx="8" fill="#111827" stroke="#1F2937"/>
+    <text x="190" y="21" text-anchor="middle" fill="#E2E8F0">Python</text>
+
+    <rect x="252" y="0" width="124" height="32" rx="8" fill="#111827" stroke="#1F2937"/>
+    <text x="314" y="21" text-anchor="middle" fill="#E2E8F0">TypeScript</text>
+
+    <rect x="390" y="0" width="150" height="32" rx="8" fill="#111827" stroke="#1F2937"/>
+    <text x="465" y="21" text-anchor="middle" fill="#E2E8F0">PyTorch / ONNX</text>
+
+    <rect x="554" y="0" width="160" height="32" rx="8" fill="#111827" stroke="#1F2937"/>
+    <text x="634" y="21" text-anchor="middle" fill="#E2E8F0">Kotlin &amp; Compose</text>
+
+    <rect x="728" y="0" width="132" height="32" rx="8" fill="#111827" stroke="#06B6D4" stroke-opacity="0.5"/>
+    <text x="794" y="21" text-anchor="middle" fill="#06B6D4">BLE / Edge AI</text>
+  </g>
+
+  <!-- Bottom signature line -->
+  <text x="64" y="278" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    agensi.io/creators/8elence  ·  github.com/diverse-07  ·  vet open-source first, build what doesn&apos;t exist
+  </text>
+</svg>
