@@ -6,9 +6,6 @@
   <a href="https://harshone.bond/">
     <img src="https://img.shields.io/badge/Portfolio-harshone.bond-F59E0B?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio: harshone.bond" />
   </a>
-  <a href="https://www.linkedin.com/in/harsh-pathak-b712b1410">
-    <img src="https://img.shields.io/badge/LinkedIn-Harsh_Pathak-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
   <a href="https://www.agensi.io/creators/8elence">
     <img src="https://img.shields.io/badge/Agensi-8elence-10B981?style=for-the-badge" alt="Agensi" />
   </a>
